@@ -78,6 +78,6 @@ node --check plugins/aiworker-relay/src/orchestrator/web/app.js
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)
 
 AIworker Relay is an independent project and is not affiliated with or endorsed by OpenAI or OpenRouter.
